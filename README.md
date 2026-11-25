@@ -1,4 +1,4 @@
-# AI Solution Engineering Portfolio — Karthik Karka
+﻿# AI Solution Engineering Portfolio — Karthik Karka
 
 **AI Automation Developer · AI Product Engineer · AI Solution Engineer**
 
@@ -15,10 +15,10 @@ Welcome to my central **AI Solution Engineering Portfolio**. This repository org
 
 | Project | What It Solves | Tech Stack | Verified Proof | Links |
 | :--- | :--- | :--- | :--- | :--- |
-| **FrontDesk AI** | Multilingual dental clinic AI receptionist, safety guardrails, deterministic zero-key fallback, & real-time `/staff` triage portal | React 19, TypeScript, Vite, Tailwind, Google Gemini API, `BroadcastChannel` | **30/30** audit checks, **23/23** E2E tests, **0px** mobile scroll | [GitHub](https://github.com/onfroy69/frontdesk-ai) · [Live App](https://frontdesk-ai-dental.vercel.app) |
-| **Hisaab** | Offline-first *kirana* credit ledger (*khata*) with in-browser receipt OCR, trilingual WhatsApp + UPI reminders, & PDF/Excel/CSV/TXT statements | React 18, TypeScript, Vite, Tailwind, Dexie.js, Tesseract.js, jsPDF, SheetJS | **15/15 (100%)** OCR at **921ms** avg, **100/100** evaluation score | [GitHub](https://github.com/onfroy69/hisaab) · [Live App](https://hisaab-app-sand.vercel.app/?today=2026-11-15) |
-| **Menu Photo Board** | Single-screen 4-stage pipeline (*No Photo → Photo Taken → Edited → Live*) with live deficit counter for Zomato/Swiggy/Instagram | Next.js 15, React 19, TypeScript, Tailwind, Supabase (PostgreSQL) | Production Next.js build & live Supabase CRUD | [GitHub](https://github.com/onfroy69/menu-photo-board) · [Live App](https://menu-photo-board.vercel.app) |
-| **PlateAndPost** | Restaurant food-photography & content service platform showcasing before/after lifts and agency workflow | React 19, Vite, TypeScript, Tailwind CSS v4, Motion | Live responsive Vercel deployment | [GitHub](https://github.com/onfroy69/PlateAndPost) · [Live App](https://plate-and-post.vercel.app) |
+| **FrontDesk AI** | Multilingual dental clinic AI receptionist, safety guardrails, deterministic zero-key fallback, & real-time `/staff` triage portal | React 19, TypeScript, Vite, Tailwind, Google Gemini API, `BroadcastChannel` | **30/30** audit checks, **23/23** E2E tests, **0px** mobile scroll | [GitHub](https://github.com/karthikkarka/frontdesk-ai) · [Live App](https://frontdesk-ai-dental.vercel.app) |
+| **Hisaab** | Offline-first *kirana* credit ledger (*khata*) with in-browser receipt OCR, trilingual WhatsApp + UPI reminders, & PDF/Excel/CSV/TXT statements | React 18, TypeScript, Vite, Tailwind, Dexie.js, Tesseract.js, jsPDF, SheetJS | **15/15 (100%)** OCR at **921ms** avg, **100/100** evaluation score | [GitHub](https://github.com/karthikkarka/hisaab) · [Live App](https://hisaab-app-sand.vercel.app/?today=2026-11-15) |
+| **Menu Photo Board** | Single-screen 4-stage pipeline (*No Photo → Photo Taken → Edited → Live*) with live deficit counter for Zomato/Swiggy/Instagram | Next.js 15, React 19, TypeScript, Tailwind, Supabase (PostgreSQL) | Production Next.js build & live Supabase CRUD | [GitHub](https://github.com/karthikkarka/menu-photo-board) · [Live App](https://menu-photo-board.vercel.app) |
+| **PlateAndPost** | Restaurant food-photography & content service platform showcasing before/after lifts and agency workflow | React 19, Vite, TypeScript, Tailwind CSS v4, Motion | Live responsive Vercel deployment | [GitHub](https://github.com/karthikkarka/PlateAndPost) · [Live App](https://plate-and-post.vercel.app) |
 
 ---
 
@@ -27,7 +27,7 @@ Welcome to my central **AI Solution Engineering Portfolio**. This repository org
 
 | Project | What It Does | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **Cafe News Digest Agent** | Scheduled daily (8:00 AM IST) zero-dependency Node.js agent that ingests Google News RSS, summarizes 5 unique stories via Gemini into *"What happened"* + *"What it means"*, renders HTML, and emails via Composio Gmail API | Node.js (built-ins), Google News RSS, Gemini `3.5 Flash Lite`, Composio API, Windows Task Scheduler | [GitHub](https://github.com/onfroy69/cafe-news-digest-agent) |
+| **Cafe News Digest Agent** | Scheduled daily (8:00 AM IST) zero-dependency Node.js agent that ingests Google News RSS, summarizes 5 unique stories via Gemini into *"What happened"* + *"What it means"*, renders HTML, and emails via Composio Gmail API | Node.js (built-ins), Google News RSS, Gemini `3.5 Flash Lite`, Composio API, Windows Task Scheduler | [GitHub](https://github.com/karthikkarka/cafe-news-digest-agent) |
 
 ---
 
@@ -36,9 +36,9 @@ Welcome to my central **AI Solution Engineering Portfolio**. This repository org
 
 | Subsection | Workflow | Stack & Integrations | Repo Link |
 | :--- | :--- | :--- | :--- |
-| **AI Front-Desk Chatbots** | **ClickBites & CafeClicks Chatbots** (Standard + Streaming variants from a 20-FAQ knowledge base) | n8n LangChain AI Agent, Gemini `3.5 Flash Lite`, `memoryBufferWindow` | [View Subsection](https://github.com/onfroy69/n8n-cafe-automations/tree/main/chatbots) |
-| **Photo Intake Pipeline** | **New Dish Photo Check** (13-node form validation → conditional routing → Google Sheets queue) | n8n Form Trigger, `If` Branching, Google Sheets OAuth2 | [View Subsection](https://github.com/onfroy69/n8n-cafe-automations/tree/main/photo-intake-pipeline) |
-| **Notifications** | **Form-to-Email Pipeline** (Automated form submission alerts) | n8n Form Trigger, Gmail OAuth2 | [View Subsection](https://github.com/onfroy69/n8n-cafe-automations/tree/main/notifications) |
+| **AI Front-Desk Chatbots** | **ClickBites & CafeClicks Chatbots** (Standard + Streaming variants from a 20-FAQ knowledge base) | n8n LangChain AI Agent, Gemini `3.5 Flash Lite`, `memoryBufferWindow` | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/chatbots) |
+| **Photo Intake Pipeline** | **New Dish Photo Check** (13-node form validation → conditional routing → Google Sheets queue) | n8n Form Trigger, `If` Branching, Google Sheets OAuth2 | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/photo-intake-pipeline) |
+| **Notifications** | **Form-to-Email Pipeline** (Automated form submission alerts) | n8n Form Trigger, Gmail OAuth2 | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/notifications) |
 
 ---
 
@@ -47,7 +47,7 @@ Welcome to my central **AI Solution Engineering Portfolio**. This repository org
 
 | Project | What It Solves & Offers | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **PlateAndPost Solution Proposals** | Translates restaurant discovery bottlenecks into quantified 16-slide Apple Bento strategy decks, 8-slide offer decks, and A4 one-pagers—rendered deterministically at `1920×1080` with automated slide QA | Puppeteer, `pdf-lib`, HTML/CSS Grid, `@fontsource/inter`, SVG | [GitHub](https://github.com/onfroy69/plateandpost-solution-proposals) |
+| **PlateAndPost Solution Proposals** | Translates restaurant discovery bottlenecks into quantified 16-slide Apple Bento strategy decks, 8-slide offer decks, and A4 one-pagers—rendered deterministically at `1920×1080` with automated slide QA | Puppeteer, `pdf-lib`, HTML/CSS Grid, `@fontsource/inter`, SVG | [GitHub](https://github.com/karthikkarka/plateandpost-solution-proposals) |
 
 ---
 
