@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Karthik Karka — AI Solution Engineering Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b0d12;
+      --card: #141821;
+      --border: #242a38;
+      --text: #f3f5f8;
+      --muted: #9aa3b2;
+      --accent: #38bdf8;
+      --accent-2: #34d399;
+      --gold: #f59e0b;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px 80px;
+    }
+    .wrap { max-width: 1020px; margin: 0 auto; }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 28px;
+      margin-bottom: 40px;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(56, 189, 248, 0.12);
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: clamp(2rem, 4vw, 2.8rem); font-weight: 800; letter-spacing: -0.02em; }
+    .role { color: var(--muted); font-size: 1.1rem; margin-top: 6px; }
+    .note {
+      margin-top: 16px;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      background: #111622;
+      border-left: 3px solid var(--gold);
+      padding: 10px 14px;
+      border-radius: 6px;
+    }
+    section { margin-bottom: 44px; }
+    h2 {
+      font-size: 1.35rem;
+      margin-bottom: 16px;
+      color: #ffffff;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(290px, 1fr));
+      gap: 18px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .card h3 { font-size: 1.12rem; color: #ffffff; margin-bottom: 6px; }
+    .card p { font-size: 0.94rem; color: var(--muted); }
+    .metric {
+      font-size: 0.85rem;
+      color: var(--accent-2);
+      font-weight: 600;
+      margin-top: 8px;
+    }
+    .stack {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-top: 10px;
+    }
+    .pill {
+      font-size: 0.76rem;
+      background: #1d2330;
+      color: #cbd5e1;
+      padding: 3px 9px;
+      border-radius: 6px;
+      border: 1px solid #2b3345;
+    }
+    .links {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      padding-top: 8px;
+      border-top: 1px solid var(--border);
+    }
+    a.btn {
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--accent);
+    }
+    a.btn:hover { text-decoration: underline; }
+    footer {
+      border-top: 1px solid var(--border);
+      padding-top: 20px;
+      color: var(--muted);
+      font-size: 0.86rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="tag">GitHub Portfolio Showcase</div>
+      <h1>Karthik Karka</h1>
+      <p class="role">AI Automation Developer &bull; AI Product Engineer &bull; AI Solution Engineer</p>
+      <p class="note">Note: All business names, customer records, clinic profiles, and proposals across these repositories are sample demonstration data built to showcase end-to-end engineering.</p>
+    </header>
+
+    <section>
+      <h2>1. AI Products &amp; Full-Stack Web Applications</h2>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>FrontDesk AI</h3>
+            <p>Multilingual dental clinic AI receptionist with medical safety guardrails, deterministic zero-key fallback, and a real-time <code>/staff</code> triage console.</p>
+            <div class="metric">30/30 Audit Checks &bull; 23/23 E2E &bull; 0px Overflow at 375px</div>
+            <div class="stack"><span class="pill">React 19</span><span class="pill">TypeScript</span><span class="pill">Gemini API</span><span class="pill">BroadcastChannel</span></div>
+          </div>
+          <div class="links">
+            <a class="btn" href="https://github.com/onfroy69/frontdesk-ai">GitHub Repo &rarr;</a>
+            <a class="btn" href="https://frontdesk-ai-dental.vercel.app">Live Demo &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Hisaab (Digital Khata &amp; OCR)</h3>
+            <p>Offline-first shop ledger in IndexedDB with in-browser Tesseract OCR for UPI screenshots, trilingual WhatsApp + UPI reminders, and PDF/Excel/CSV/TXT statements.</p>
+            <div class="metric">15/15 OCR Accuracy (921ms avg) &bull; 100/100 Grader Score</div>
+            <div class="stack"><span class="pill">React 18</span><span class="pill">Dexie.js</span><span class="pill">Tesseract.js</span><span class="pill">jsPDF / SheetJS</span></div>
+          </div>
+          <div class="links">
+            <a class="btn" href="https://github.com/onfroy69/hisaab">GitHub Repo &rarr;</a>
+            <a class="btn" href="https://hisaab-app-sand.vercel.app/?today=2026-11-15">Live Demo &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Menu Photo Board</h3>
+            <p>Single-screen Next.js + Supabase pipeline tracking cafe dishes from <em>No Photo</em> to <em>Live</em> on Zomato, Swiggy, and Instagram with a real-time deficit counter.</p>
+            <div class="metric">Optimistic Updates &bull; Live Supabase PostgreSQL</div>
+            <div class="stack"><span class="pill">Next.js 15</span><span class="pill">Supabase</span><span class="pill">TypeScript</span><span class="pill">Tailwind</span></div>
+          </div>
+          <div class="links">
+            <a class="btn" href="https://github.com/onfroy69/menu-photo-board">GitHub Repo &rarr;</a>
+            <a class="btn" href="https://menu-photo-board.vercel.app">Live Demo &rarr;</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>PlateAndPost</h3>
+            <p>Restaurant food-photography and social content platform featuring before/after showcases, deliverables, and transparent service structure.</p>
+            <div class="stack"><span class="pill">React 19</span><span class="pill">Vite</span><span class="pill">Tailwind v4</span><span class="pill">Motion</span></div>
+          </div>
+          <div class="links">
+            <a class="btn" href="https://github.com/onfroy69/PlateAndPost">GitHub Repo &rarr;</a>
+            <a class="btn" href="https://plate-and-post.vercel.app">Live Website &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>2. AI Agents &amp; Scheduled Automations</h2>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>Cafe News Digest Agent</h3>
+            <p>Zero-dependency Node.js agent scheduled daily at 8:00 AM IST: ingests Google News RSS, summarizes 5 unique stories with Gemini, generates HTML, and emails via Composio Gmail.</p>
+            <div class="stack"><span class="pill">Node.js</span><span class="pill">Google News RSS</span><span class="pill">Gemini API</span><span class="pill">Composio</span></div>
+          </div>
+          <div class="links">
+            <a class="btn" href="https://github.com/onfroy69/cafe-news-digest-agent">GitHub Repo &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>3. n8n AI Chatbots &amp; Workflow Automations</h2>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>n8n AI Chatbots &amp; Cafe Automations</h3>
+            <p>Structured into 3 subsections: (1) ClickBites &amp; CafeClicks LangChain Gemini chatbots, (2) 13-node New Dish Photo Check with Google Sheets, and (3) Form-to-Email notifications.</p>
+            <div class="stack"><span class="pill">n8n Cloud</span><span class="pill">LangChain Agent</span><span class="pill">Gemini 3.5 Flash Lite</span><span class="pill">Google Sheets</span></div>
+          </div>
+          <div class="links">
+            <a class="btn" href="https://github.com/onfroy69/n8n-cafe-automations">GitHub Repo &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>4. Automated Client Solutions &amp; Proposal Engineering</h2>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>PlateAndPost Solution Proposals</h3>
+            <p>Programmatic HTML/CSS &rarr; Puppeteer &rarr; <code>pdf-lib</code> pipeline generating verified 1920&times;1080 Apple Bento strategy decks and A4 client offers from sample restaurant case studies.</p>
+            <div class="metric">16-Slide Strategy Deck + 8-Slide Offer + A4 One-Pager</div>
+            <div class="stack"><span class="pill">Puppeteer</span><span class="pill">pdf-lib</span><span class="pill">HTML/CSS Grid</span><span class="pill">@fontsource</span></div>
+          </div>
+          <div class="links">
+            <a class="btn" href="https://github.com/onfroy69/plateandpost-solution-proposals">GitHub Repo &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Karthik Karka &bull; MIT License &bull; <a class="btn" href="https://github.com/onfroy69">github.com/onfroy69</a>
+    </footer>
+  </div>
+</body>
+</html>
