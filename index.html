@@ -203,23 +203,59 @@
     </section>
 
     <section>
-      <h2>3. n8n AI Chatbots &amp; Workflow Automations</h2>
+      <h2>3. n8n AI Chatbots</h2>
       <div class="grid">
         <article class="card">
           <div>
-            <h3>n8n AI Chatbots &amp; Workflow Automations</h3>
-            <p>Structured into 5 subsections: (1) CafeClicks LangChain Gemini chatbot, (2) 13-node New Dish Photo Check with Google Sheets, (3) Form-to-Email notifications, (4) Urgent Gmail &rarr; Google Sheets logger with error alerts, and (5) 21-node Gadget &amp; More RAG customer support drafts.</p>
-            <div class="stack"><span class="pill">n8n Cloud</span><span class="pill">LangChain RAG</span><span class="pill">Gemini 2.5 Flash</span><span class="pill">Google Sheets &amp; Gmail</span></div>
+            <h3>CafeClicks AI Front-Desk Chatbot</h3>
+            <p>Public hosted chat powered by n8n LangChain AI Agent, Gemini 2.5 Flash, a 5-message memory window, and a 20-FAQ cafe knowledge base with lead-capture fallback.</p>
+            <div class="stack"><span class="pill">n8n Cloud</span><span class="pill">LangChain Agent</span><span class="pill">Gemini 2.5 Flash</span><span class="pill">lastNode</span></div>
           </div>
           <div class="links">
-            <a class="btn" href="https://github.com/karthikkarka/n8n-cafe-automations">GitHub Repo &rarr;</a>
+            <a class="btn" href="https://github.com/karthikkarka/n8n-cafe-automations/tree/main/chatbots">View Chatbot &rarr;</a>
           </div>
         </article>
       </div>
     </section>
 
     <section>
-      <h2>4. Automated Client Solutions &amp; Proposal Engineering</h2>
+      <h2>4. n8n Workflow Automations</h2>
+      <div class="grid">
+        <article class="card">
+          <div>
+            <h3>New Dish Photo Check &amp; Form-to-Email</h3>
+            <p>13-node cafe dish photo intake pipeline (form validation &rarr; Google Sheets waiting queue) plus lightweight Form-to-Email Gmail alerts.</p>
+            <div class="stack"><span class="pill">n8n Cloud</span><span class="pill">Form Trigger</span><span class="pill">Google Sheets</span><span class="pill">Gmail</span></div>
+          </div>
+          <div class="links">
+            <a class="btn" href="https://github.com/karthikkarka/n8n-cafe-automations">GitHub Repo &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Agency Urgent Gmail &rarr; Google Sheets</h3>
+            <p>7-node workflow polling Gmail every 5 minutes for unread urgent emails, logging to Google Sheets (retry 3&times;), marking as read, and sending Gmail error alerts.</p>
+            <div class="stack"><span class="pill">n8n Cloud</span><span class="pill">Gmail Trigger</span><span class="pill">Google Sheets</span><span class="pill">Error Trigger</span></div>
+          </div>
+          <div class="links">
+            <a class="btn" href="https://github.com/karthikkarka/gmail-urgent-to-sheets">GitHub Repo &rarr;</a>
+          </div>
+        </article>
+        <article class="card">
+          <div>
+            <h3>Gadget &amp; More Support RAG Drafts</h3>
+            <p>21-node RAG automation indexing policies into Simple Vector Store, filtering no-reply emails, drafting grounded Gemini replies (or fallback drafts), and auto-labeling threads.</p>
+            <div class="stack"><span class="pill">n8n Cloud</span><span class="pill">Vector Store RAG</span><span class="pill">Gemini Embeddings</span><span class="pill">Gmail Drafts</span></div>
+          </div>
+          <div class="links">
+            <a class="btn" href="https://github.com/karthikkarka/gadget-more-support-rag-drafts">GitHub Repo &rarr;</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>5. Automated Client Solutions &amp; Proposal Engineering</h2>
       <div class="grid">
         <article class="card">
           <div>

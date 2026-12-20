@@ -31,20 +31,28 @@ Welcome to my central **AI Solution Engineering Portfolio**. This repository org
 
 ---
 
-### 3. n8n AI Chatbots & Workflow Automations
-*Low-code AI agents and structured business-process pipelines exported as reusable n8n workflows.*
+### 3. n8n AI Chatbots
+*Conversational AI front-desk agents built with n8n LangChain nodes.*
 
-| Subsection | Workflow | Stack & Integrations | Repo Link |
+| Chatbot | What It Does | Stack & Integrations | Repo Link |
 | :--- | :--- | :--- | :--- |
-| **AI Front-Desk Chatbot** | **CafeClicks Chatbot** (Hosted public chat from a 20-FAQ knowledge base) | n8n LangChain AI Agent, Gemini `2.5 Flash`, `memoryBufferWindow` (5-message window) | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/chatbots) |
-| **Photo Intake Pipeline** | **New Dish Photo Check** (13-node form validation → conditional routing → Google Sheets queue) | n8n Form Trigger, `If` Branching, Google Sheets OAuth2 | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/photo-intake-pipeline) |
-| **Notifications** | **Form-to-Email Pipeline** (Automated form submission alerts) | n8n Form Trigger, Gmail OAuth2 | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/notifications) |
-| **Urgent Email Logger** | **Agency Urgent Gmail → Google Sheets** (7-node poller, retry 3×, mark-as-read dedup & error alerts) | n8n Gmail Trigger, Google Sheets OAuth2, Error Trigger | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/gmail-urgent-to-sheets) |
-| **Customer Support RAG Drafts** | **Gadget & More Support Drafts** (21-node vector store RAG agent, fallback draft & auto-labeling) | n8n Simple Vector Store, Gemini Embeddings & Chat, Gmail OAuth2, Error Trigger | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/customer-support-drafts) |
+| **CafeClicks AI Front-Desk Chatbot** | Hosted public chat answering cafe owner questions from a 20-FAQ knowledge base with lead-capture fallback | n8n LangChain AI Agent, Gemini `2.5 Flash`, `memoryBufferWindow` (5-message window), `lastNode` | [View Chatbot](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/chatbots) |
 
 ---
 
-### 4. Automated Client Solutions & Proposal Engineering
+### 4. n8n Workflow Automations
+*Structured business-process pipelines exported as reusable, sanitized n8n workflows.*
+
+| Automation | What It Does | Stack & Integrations | Repo Link |
+| :--- | :--- | :--- | :--- |
+| **New Dish Photo Check** | 13-node form validation → conditional routing → Google Sheets photoshoot queue | n8n Form Trigger, `If` Branching, Google Sheets OAuth2 | [View Pipeline](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/photo-intake-pipeline) |
+| **Form-to-Email Notification** | Automated form submission alerts via Gmail | n8n Form Trigger, Gmail OAuth2 | [View Pipeline](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/notifications) |
+| **Agency Urgent Gmail → Google Sheets** | 7-node poller (`subject:urgent`, unread, every 5 min), retry 3×, mark-as-read dedup & Error Trigger Gmail alerts | n8n Gmail Trigger, Google Sheets OAuth2, Error Trigger | [GitHub](https://github.com/karthikkarka/gmail-urgent-to-sheets) |
+| **Gadget & More Support RAG Drafts** | 21-node vector store RAG agent that filters automated emails, checks similarity scores, drafts grounded replies (or fallback research drafts), and labels handled threads | n8n Simple Vector Store, Gemini Embeddings & Chat, Gmail OAuth2, Error Trigger | [GitHub](https://github.com/karthikkarka/gadget-more-support-rag-drafts) |
+
+---
+
+### 5. Automated Client Solutions & Proposal Engineering
 *Sales engineering & automated HTML-to-PDF presentation tooling.*
 
 | Project | What It Solves & Offers | Tech Stack | Links |
