@@ -36,9 +36,11 @@ Welcome to my central **AI Solution Engineering Portfolio**. This repository org
 
 | Subsection | Workflow | Stack & Integrations | Repo Link |
 | :--- | :--- | :--- | :--- |
-| **AI Front-Desk Chatbots** | **ClickBites & CafeClicks Chatbots** (Standard + Streaming variants from a 20-FAQ knowledge base) | n8n LangChain AI Agent, Gemini `3.5 Flash Lite`, `memoryBufferWindow` | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/chatbots) |
+| **AI Front-Desk Chatbot** | **CafeClicks Chatbot** (Hosted public chat from a 20-FAQ knowledge base) | n8n LangChain AI Agent, Gemini `2.5 Flash`, `memoryBufferWindow` (5-message window) | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/chatbots) |
 | **Photo Intake Pipeline** | **New Dish Photo Check** (13-node form validation → conditional routing → Google Sheets queue) | n8n Form Trigger, `If` Branching, Google Sheets OAuth2 | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/photo-intake-pipeline) |
 | **Notifications** | **Form-to-Email Pipeline** (Automated form submission alerts) | n8n Form Trigger, Gmail OAuth2 | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/notifications) |
+| **Urgent Email Logger** | **Agency Urgent Gmail → Google Sheets** (7-node poller, retry 3×, mark-as-read dedup & error alerts) | n8n Gmail Trigger, Google Sheets OAuth2, Error Trigger | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/gmail-urgent-to-sheets) |
+| **Customer Support RAG Drafts** | **Gadget & More Support Drafts** (21-node vector store RAG agent, fallback draft & auto-labeling) | n8n Simple Vector Store, Gemini Embeddings & Chat, Gmail OAuth2, Error Trigger | [View Subsection](https://github.com/karthikkarka/n8n-cafe-automations/tree/main/customer-support-drafts) |
 
 ---
 
