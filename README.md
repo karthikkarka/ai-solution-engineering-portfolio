@@ -1,8 +1,8 @@
-﻿# AI Automation Developer Portfolio — Karthik Karka
+﻿# AI Solution Engineering Portfolio — Karthik Karka
 
-**AI Automation Developer**
+**AI Solution Engineer & AI Automation Engineer**
 
-Welcome to my central **AI Automation Developer Portfolio**. This repository organizes every production web application, AI agent, n8n workflow automation, and automated proposal-engineering pipeline I have built—structured for technical recruiters, hiring managers, and beginner explorers alike.
+Welcome to my central **AI Solution Engineering Portfolio**. This repository organizes every production web application, AI agent, n8n workflow automation, and automated proposal-engineering pipeline I have built—structured for technical recruiters, hiring managers, and beginner explorers alike.
 
 > **Sample Data Note:** Client case studies, store/clinic records, and contact placeholders across these projects are **sample demonstration datasets** built to validate real-world workflows end to end.
 
