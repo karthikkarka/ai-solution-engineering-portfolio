@@ -27,6 +27,7 @@ Welcome to my central **AI Solution Engineering Portfolio**. This repository org
 
 | Project | What It Does | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **Daily Newsletter Automation** | Python automation pipeline that gathers daily AI updates, verifies live HTTP citations & deep links (`validate_citations.py` + `verify_urls.py`), sends HTML issues via Gmail SMTP, tracks `sent_history.json`, and monitors IMAP unsubscribes | Python, Gmail SMTP/IMAP, HTTP Link Verification, AI Research | [GitHub](https://github.com/karthikkarka/daily-newsletter-automation) |
 | **Cafe News Digest Agent** | Scheduled daily (8:00 AM IST) zero-dependency Node.js agent that ingests Google News RSS, summarizes 5 unique stories via Gemini into *"What happened"* + *"What it means"*, renders HTML, and emails via Composio Gmail API | Node.js (built-ins), Google News RSS, Gemini `3.5 Flash Lite`, Composio API, Windows Task Scheduler | [GitHub](https://github.com/karthikkarka/cafe-news-digest-agent) |
 
 ---
